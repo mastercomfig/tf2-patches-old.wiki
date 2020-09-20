@@ -1,0 +1,12 @@
+[Home](Home)
+------------
+
+* [Things to keep in mind with TC2](Things-to-keep-in-mind-with-TC2)
+* Installation
+  * **[Basic](https://github.com/mastercomfig/team-comtress-2#basic-installation)**
+  * [Advanced](Advanced-Installation-Instructions)
+* [New console commands and launch options](New-console-commands-and-launch-options)
+* Build Instructions
+  * [Windows](Windows-Build-Instructions)
+  * [Linux](Linux-Build-Instructions)
+  * ~~Mac~~
