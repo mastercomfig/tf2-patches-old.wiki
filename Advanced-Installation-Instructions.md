@@ -36,7 +36,7 @@ Methods 1 and 2 require logging into your Steam account with third-party utiliti
 
 ### Method 3: Steam Client Console
 
-1. Open [this link](steam://open/console) to reveal the Console tab in your Steam client.
+1. Visit steam://open/console (e.g. put this in your browser address bar) to reveal the Console tab in your Steam client.
 	* Make sure you have at least 22 GB of free space **on the drive that the Steam client is installed to**.
 		* You can move the files after downloading them.
 2. Run the following commands in your Steam console, in order:
