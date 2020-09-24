@@ -27,7 +27,7 @@ Command | Description | Default (Old Default) | Changes
 `sv_motd_unload_on_dismissal` | Unload contents of the MOTD when closed | 1 (0) | MOTD is now unloaded when the MOTD is closed
 `sv_namechange_cooldown_seconds` | Cooldown between player name changes | 300 (30) | Increased cooldown from 30 seconds to 300 seconds to match CS:GO default
 `sv_restrict_aspect_ratio_fov` | Restrict FOV for monitors with aspect ratios above 16:9 | 2 (1) | TF2 default only affects ultrawide users in windowed mode, Comtress default also restricts ultrawide users in fullscreen
-`tf_impactwatertime` | Time in seconds that the water impact decals last? | 0.1f (1.0f) | Unlocked so players can change the value
+`tf_impactwatertime` | Spawn water bullet impacts every X seconds | 0.1f (1.0f) | Unlocked command so bullet water impacts can be spawned more or less often
 `tf_impactwatertimeenable` | Enables effects when bullets hit water | 1 (1) | Unlocked command so bullet-water impacts can be disabled
 `tf_damage_disablespread` | Enables random damage spread | 1 (1) | Fall damage no longer has damage spread
 `tf_medieval_thirdperson` | Use third person in medieval mode | 0 (0) | Added cheat flag
