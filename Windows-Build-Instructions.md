@@ -21,7 +21,7 @@
 ### Running and Debugging
 
 1. For the compiled binaries to run, you will need to copy your current TF2 installation to `..\game` (relative to your repository, outside of it).
-2. To setup debugging, in Visual Studio, select `Client (TF)` as the startup project, then go to its `Properties > Configuration Properties > Debugging`. Set `Command` to your `..\game\hl2.exe` binary, the `Command Arguments` to `-steam -game tf -insecure -novid -nojoy -nosteamcontroller -nohltv -particles 1 -noborder -particle_fallback 2 -dev -allowdebug` and `Working Directory` to your game installation folder i.e. `..\game\bin`.
+2. To setup debugging, in Visual Studio, select `Client (TF)` as the startup project, then go to its `Properties > Configuration Properties > Debugging`. Set `Command` to your `..\game\hl2.exe` binary, the `Command Arguments` to `-steam -game tf -insecure -novid -nojoy -nosteamcontroller -nohltv -particles 1 -particle_fallback 2 -dev -allowdebug` and `Working Directory` to your game installation folder i.e. `..\game\bin`.
     * Note: All the paths here are relative to your copy of the repository (same place where `games.sln` is located), do **not** set these values verbatim.
 3. For server, follow the same procedures but choose the `Server (TF)` project and set the `Command` to `..\game\srcds.exe`. The suggested server launch options are `-game tf -console -nomaster -insecure +sv_pure 0 +maxplayers 32 +sv_lan 1 -dev -allowdebug`.
 
@@ -31,5 +31,6 @@ Other launch options to consider:
 Option | Description
 ------ | -----------
 `-sw` | Force windowed mode. (Same as `-startwindowed`, `-window`, and `-windowed`)
+`-border` | Enable window borders.
 `-w WIDTH` `-h HEIGHT` | Set the resolution. (Same as `-width` and `-height`)
 `+map MAPNAME` | Automatically launch a map on startup.
