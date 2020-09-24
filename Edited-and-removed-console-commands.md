@@ -38,6 +38,6 @@ Command | Description | Default (Old Default) | Changes
 ### Removed Console Commands:
 Command | Reasoning
 ------- | ---------
-`cl_cmdrate` | Replaced with `cl_cmdinterval`
-`cl_interp` | Optimizations to interp allow for `cl_interpratio` to be the only thing that needs changing
-`cl_updaterate` | Replaced with `cl_updateinterval`
+`cl_cmdrate` | Replaced with `cl_cmdinterval` to sync up simulation rate and networking rate
+`cl_updaterate` | Replaced with `cl_updateinterval` to sync up simulation rate and networking rate
+`cl_interp` | No longer necessary because simulation rate and networking rate are now synced, `cl_interp_ratio` can be used instead
