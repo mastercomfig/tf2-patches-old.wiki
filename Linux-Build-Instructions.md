@@ -28,5 +28,5 @@
 1. Prepare for unforeseen consequences. (Crashes during compilation are common.)
 2. Run `./build.sh` to compile. This can take any amount of time- 10-15 minutes is average.
 3. To make sure it compiled correctly, run it again. If you see no errors, then it compiled. **Success!**
-4. Run `link.sh` to symlink your tf2 assets into the `../game` folder. You will get some 'errors' complaining about files already existing; that is normal.
+4. Run `./link.sh` to symlink your tf2 assets into the `../game` folder. You will get some 'errors' complaining about files already existing; that is normal.
 5. Run in the main repo folder `./run.sh` to launch the game.
