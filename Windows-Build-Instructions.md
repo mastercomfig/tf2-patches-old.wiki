@@ -12,6 +12,7 @@
 6. Run `reg add "HKLM\SOFTWARE\WOW6432Node\Microsoft\VisualStudio\10.0\Projects\{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}" /v DefaultProjectExtension /t REG_SZ /d vcproj /f`
 7. Set the [environment variables](https://superuser.com/a/985947) `VALVE_NO_AUTO_P4` to `true` and `PreferredToolArchitecture` to `x64`.
 8. Run `.\creategameprojects_dev.bat`.
+    * For Debug, use `.\creategameprojects_debug.bat`.
 9. Open `.\games.sln`.
 10. Select all projects. Go to `Properties > C/C++ > Language > C++ Language Standard` and set `language standard` to `C++17`.
 11. Build the VS project.
