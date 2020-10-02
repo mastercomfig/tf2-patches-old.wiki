@@ -22,6 +22,13 @@
 
 *This occurs on Arch/pacman based distros as far as we know.*
 
+
+*Note: If you get an error in compiling due to `ft2build.h` being missing, you need a symlink*:
+
+`sudo ln -s /usr/include/freetype2/ft2build.h /usr/include/`
+
+
+
 ### Instructions:
 
 0. Make sure the path leading up to `team-comtress-2` has no spaces in it. This will lead to errors compiling Protobuf and gperftools (needed for tcmalloc).
