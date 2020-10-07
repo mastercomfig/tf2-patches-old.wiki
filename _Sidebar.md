@@ -10,4 +10,4 @@
 * Build Instructions:
   * [Windows](Windows-Build-Instructions)
   * [Linux](Linux-Build-Instructions)
-  * ~~Mac~~
+  * ~~[Mac](Mac-Build-Instructions)~~
