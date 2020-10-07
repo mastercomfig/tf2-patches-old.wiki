@@ -6,7 +6,7 @@ Methods 1 and 2 require logging into your Steam account with third-party utiliti
 
 Note: If you launch TC2 with Steam Cloud Sync enabled for TF2, Steam will restore your current TF2 `config.cfg` to TC2, and some obscure cvars may cause performance problems or even crashes. It is advised to keep TF2's Cloud Sync disabled for the time being.
 
-*If these instructions are too confusing for you, [use the basic instructions from the README](https://github.com/mastercomfig/team-comtress-2#basic-installation).*
+*If you would like simpler instructions, [use the basic instructions from the README](https://github.com/mastercomfig/team-comtress-2#basic-installation).*
 #
 ### Method 1: DepotDownloader ***(recommended)***
 
