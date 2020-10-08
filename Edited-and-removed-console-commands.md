@@ -4,6 +4,7 @@ Some console commands have had their defaults changed in Comtress, either to wor
 
 Command | New default | Old default | Changes | Description
 ------: | ----------- | ----------- | ------- | -----------
+`cl_interp_ratio` | N/A | `1` | Restricted to integers (whole numbers) to align with ticks | Controls the ratio for interpolation, with the equation for interpolation being `cl_interp_ratio` / `cl_updateinterval`
 `cl_jiggle_bone_framerate_cutoff` | `66` | `20` | Increased default FPS cutoff from 20fps to 66fps. | Minimum framerate before jigglebones are disabled.
 `cl_particle_retire_cost` | N/A | `0` | Command is now client side, and cost of deleting particles can be changed. (mostly for lower end PCs) | How many particles need to be visible in order to delete particles.
 `cl_ragdoll_fade_time` | N/A | `15` | Command now affects cosmetics, rather than cosmetics using the hard coded 15 seconds. | How long in seconds before ragdolls fade.
