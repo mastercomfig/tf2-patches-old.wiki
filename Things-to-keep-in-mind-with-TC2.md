@@ -1,5 +1,5 @@
 1. **TC2 is not a fully featured game; many things do not work.**
-	* While the item schema loads properly, the GC will not matchmake you because of your old client version, so you can only connect to special TC2 servers. [See our Discord]((https://discord.gg/CuPb2zV)) for playtests on these.
+	* While the item schema loads properly, the GC will not matchmake you because of your old client version, so you can only connect to special TC2 servers. [See our Discord](https://discord.gg/CuPb2zV) for playtests on these.
 
 2. Because TC2 is based on a source code leak from mid-2017, **it predates many of the changes added in Jungle Inferno.**
 	* For instance, while the item schema loads correctly, so you can edit your loadout freely with modern items, **newer items may not actually work in-game**, and Jungle Inferno (and later) **balance changes are not implemented**, despite what the item descriptions (from the modern schema) might say.
