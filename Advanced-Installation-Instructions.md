@@ -18,7 +18,7 @@ Note: If you launch TC2 with Steam Cloud Sync enabled for TF2, Steam will restor
 3. Once the game download is finished, download `game_clean.zip` from the [latest TC2 release](https://github.com/mastercomfig/team-comtress-2/releases/latest).
 4. Extract the files from `game_clean.zip` into the TC2 folder, overwriting existing files.
 5. Launch with `.\start_tf2.bat`.
-	* Note: Steam *must* be running in order to connect to servers ***Including local ones***. Demos *will* load without Steam running, however, for benchmarking purposes.
+	* Note: Steam *must* be running in order to connect to servers, ***including local ones***. Demos *will* load without Steam running, however, for benchmarking purposes.
 #
 ### Method 2: SteamDepotDownloader-GUI
 
@@ -34,7 +34,7 @@ Note: If you launch TC2 with Steam Cloud Sync enabled for TF2, Steam will restor
 7. Once all of the depots have finished downloading, download `game_clean.zip` from the [latest TC2 release](https://github.com/mastercomfig/team-comtress-2/releases/latest).
 8. Extract the files from `game_clean.zip` into the TC2 folder from step 1, overwriting existing files.
 9. Launch with `.\start_tf2.bat`.
-	* Note: Steam *must* be running in order to connect to servers ***including local ones***. Demos *will* load without Steam running, however, for benchmarking purposes.
+	* Note: Steam *must* be running in order to connect to servers, ***including local ones***. Demos *will* load without Steam running, however, for benchmarking purposes.
 #
 ### Method 3: Steam Client Console
 
@@ -53,4 +53,4 @@ Note: If you launch TC2 with Steam Cloud Sync enabled for TF2, Steam will restor
 6. Download `game_clean.zip` from the [latest release](https://github.com/mastercomfig/team-comtress-2/releases/latest).
 7. Extract the files from `game_clean.zip` into the TC2 folder, overwriting existing files.
 8. Launch with `.\start_tf2.bat`.
-	* Note: Steam *must* be running in order to connect to servers ***including local ones***. Demos *will* load without Steam running, however, for benchmarking purposes.
+	* Note: Steam *must* be running in order to connect to servers, ***including local ones***. Demos *will* load without Steam running, however, for benchmarking purposes.
