@@ -6,7 +6,7 @@ Command | New default | Old default | Changes | Description
 ------: | ----------- | ----------- | ------- | -----------
 `cl_interp_ratio` | N/A | `2` | Restricted to integers (whole numbers) to align with ticks | Controls the ratio for interpolation, with the equation for interpolation being `cl_interp_ratio` / `cl_updateinterval`
 `cl_jiggle_bone_framerate_cutoff` | `66` | `20` | Increased default FPS cutoff from 20fps to 66fps. | Minimum framerate before jigglebones are disabled.
-`cl_particle_retire_cost` | N/A | `0` | Command is now client side, and cost of deleting particles can be changed. (mostly for lower end PCs) | How many particles need to be visible in order to delete particles.
+`cl_particle_retire_cost` | `-10` | `0` | Added functionality for negative numbers where particles that take up less than that percentage of the screen are removed. Old functionality is accessible with positive numbers rather than negative numbers | Delete particles based on how much of the screen they take up. Measured in percentage
 `cl_ragdoll_fade_time` | N/A | `15` | Command now affects cosmetics, rather than cosmetics using the hard coded 15 seconds. | How long in seconds before ragdolls fade.
 `con_filter_enable` | N/A | `0` | Added `con_filter_enable 3` which disables all console output. | Filter console output based on `con_filter_text`.
 `default_fov` | `90` | `75` | Increased default FOV to `90` for obvious reasons. | Default FOV to use if FOV is not already set.
