@@ -4,7 +4,7 @@ Some of the things in the options menu are now different! It is recommended to c
 
 Setting | Changes | New/Edited Options | Description
 ------- | ------- | ------------------ | -----------
-Shader Detail | Medium and below now reduce the quality of cables and the sky. Low enables fast path rendering on most objects, disables phong, and enables low quality skybox textures. | The `Low` setting is now `Medium`, and an all new `Low` setting has been added | The quality of shaders, this includes things like skybox quality and phong (shininess of objects).
+Shader Detail | `Medium` and below now reduce the quality of cables and the sky. `Low` enables fast path rendering on most objects, disables phong, and enables low quality skybox textures. | The `Low` setting is now `Medium`, and an all new `Low` setting has been added | The quality of shaders, this includes things like skybox quality and phong (shininess of objects).
 
 #
 ### Sound Options:
