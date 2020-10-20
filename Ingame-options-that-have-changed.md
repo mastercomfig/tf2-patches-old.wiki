@@ -10,4 +10,4 @@ Shader Detail | `Medium` and below now reduce the quality of cables and the sky.
 ### Sound Options:
 Setting | Changes | New/Edited Options | Description
 ------- | ------- | ------------------ | -----------
-Sound Quality | `dsp_off` is now set to `1` on all settings except the new `Very High` | All of the settings have been moved up one, `High` is now the new `Very High`, `Medium` is now `High`, `Low` is now `Medium`, and there is an all new `Low` Setting | The quality of sound, this includes things like audio effects (like echo or the pitch of the sound based on distance and other factors)
+Sound Quality | `dsp_off` is now set to `1` on `Low` | All of the settings have been moved up one, `High` is now the new `Very High`, `Medium` is now `High`, `Low` is now `Medium`, and there is an all new `Low` Setting | The quality of sound, this includes things like audio effects (like echo or the pitch of the sound based on distance and other factors)
