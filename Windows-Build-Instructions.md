@@ -29,7 +29,7 @@
 2. To setup debugging in Visual Studio:
     1. Select `Client (TF)` as the startup project, then go to its `Properties > Configuration Properties > Debugging`. Set the following:
         * `Command` to your `..\game\hl2.exe` binary.
-        * `Command Arguments` to `-steam -game tf -insecure -novid -nojoy -nosteamcontroller -nohltv -particles 1 -particle_fallback 2 -dev -allowdebug`.
+        * `Command Arguments` to `-steam -game tf -insecure -novid -nojoy -nosteamcontroller -nohltv -particle_fallback 2 -allowdebug`.
         * `Working Directory` to your game installation folder i.e. `..\game\bin`.
           * *Note: All the paths here are relative to your copy of the repository (same place where `games.sln` is located), do **not** set these values verbatim.*
     2. For server, follow the same procedures, but choose `Server (TF)` as the startup project, and set the following:
