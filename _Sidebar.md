@@ -2,7 +2,7 @@
 ------------
 
 * [Things to keep in mind with TC2](Things-to-keep-in-mind-with-TC2)
-* [Full change notes](Changelist)
+* [Changelog](Changelog)
 * Installation:
   * **[Basic](https://github.com/mastercomfig/team-comtress-2#basic-installation)**
   * [Advanced](Advanced-Installation-Instructions)
