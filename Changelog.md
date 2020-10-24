@@ -3,7 +3,6 @@
 ## Game Changes
 
 * Added [Ultimate TF2 Visual Fix Pack](https://github.com/agrastiOs/Ultimate-TF2-Visual-Fix-Pack)
-  * Note: at this current time, these asset fixes are not compatible with pure servers. This will be fixed in a future release.
 * Fixed many reflect bugs (@wgetJane)
   * Fixed many reflect kill icons not showing: stunball, ornament, cleaver, flare, arrow headshot, burning arrow, burning arrow headshot
   * Fixed many reflected projectiles not showing the correct team color: shattered ornament particle effect, stunball trail, ornament trail, flare, crossbow bolt, repair bolt
