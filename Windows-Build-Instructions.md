@@ -11,9 +11,9 @@
 5. Build both the Debug and Release configuration.
 6. Run `reg add "HKLM\SOFTWARE\WOW6432Node\Microsoft\VisualStudio\10.0\Projects\{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}" /v DefaultProjectExtension /t REG_SZ /d vcproj /f`
 7. Set the following [environment variables](https://superuser.com/a/985947):
-    Name | Value
-    ---- | -----
-    `VALVE_NO_AUTO_P4` | `1`
+    Name                        | Value
+    ----                        | -----
+    `VALVE_NO_AUTO_P4`          | `1`
     `PreferredToolArchitecture` | `x64`
 8. Run `.\creategameprojects_dev.bat`.
     * For Debug, use `.\creategameprojects_debug.bat`.
@@ -28,20 +28,20 @@
 1. For the compiled binaries to run, you will need to copy your current TF2 installation to `..\game` (relative to your repository, outside of it).
 2. To setup debugging in Visual Studio:
     1. Select `Client (TF)` as the startup project, then go to its `Properties > Configuration Properties > Debugging`. Set the following:
-        * `Command` to your `..\game\hl2.exe` binary.
+        * `Command` to `$(SolutionDir)..\game\hl2.exe`.
         * `Command Arguments` to `-steam -game tf -insecure -novid -nojoy -nosteamcontroller -nohltv -particle_fallback 2 -allowdebug`.
-        * `Working Directory` to your game installation folder i.e. `..\game\bin`.
-          * *Note: All the paths here are relative to your copy of the repository (same place where `games.sln` is located), do **not** set these values verbatim.*
+        * `Working Directory` to `$(SolutionDir)..\game`.
+          * *Note: All the paths here are relative to your copy of the repository (same place where `games.sln` is located).
     2. For server, follow the same procedures, but choose `Server (TF)` as the startup project, and set the following:
-        * `Command` to `..\game\srcds.exe`.
-        * The suggested `Command Arguments` are `-game tf -console -nomaster -insecure +sv_pure 0 +maxplayers 32 +sv_lan 1 -dev -allowdebug`.
+        * `Command` to `$(SolutionDir)..\game\srcds.exe`.
+        * `Command Arguments` to `-game tf -console -nomaster -insecure +sv_pure 0 +maxplayers 32 +sv_lan 1 -allowdebug`.
 
 *See [the Valve Developer Wiki](https://developer.valvesoftware.com/wiki/Installing_and_Debugging_the_Source_Code) for another explanation of the last two steps.*
 
-Other launch options to consider:
-Option | Description
------- | -----------
-`-sw` | Force windowed mode. (Same as `-startwindowed`, `-window`, and `-windowed`)
-`-border` | Enable window borders.
+#### Other launch options to consider:
+Option                 | Description
+------                 | -----------
+`-sw`                  | Force windowed mode. (Same as `-startwindowed`, `-window`, and `-windowed`)
+`-border`              | Enable window borders.
 `-w WIDTH` `-h HEIGHT` | Set the resolution. (Same as `-width` and `-height`)
-`+map MAPNAME` | Automatically launch a map on startup.
+`+map MAPNAME`         | Automatically launch a map on startup.
