@@ -7,6 +7,7 @@
     * C++ MFC for latest v142 build tools (x86 & x64)
 2. Clone this repository.
 3. Run `.\download_libs.bat`.
+    * Note: This requires [curl](https://curl.haxx.se/windows/). (included with Windows 10 build 17063 or later)
 4. Open `.\thirdparty\protobuf-2.5.0\vsprojects\libprotobuf.vcxproj`.
 5. Build both the Debug and Release configuration.
 6. Run `reg add "HKLM\SOFTWARE\WOW6432Node\Microsoft\VisualStudio\10.0\Projects\{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}" /v DefaultProjectExtension /t REG_SZ /d vcproj /f`
