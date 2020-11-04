@@ -1,6 +1,7 @@
 **DISCLAIMER**: If you are not a developer, building the game from source is not what you want. Use the pre-built [Releases](https://github.com/mastercomfig/team-comtress-2/releases). Also, building this on [Mac](Mac-Build-Instructions)/[Linux](Linux-Build-Instructions), while possible, is not covered here. Please let us know if you get it to work!
 #
 ### Building
+
 1. Get [Visual Studio 2019 Community Edition](https://visualstudio.microsoft.com/vs/) for building TF2. The required installation components are:
     * Desktop development with C++
     * C++ MFC for latest v142 build tools (x86 & x64)
@@ -20,8 +21,12 @@
 9. Open `.\games.sln`.
 10. Select all projects. Go to `Properties > C/C++ > Language > C++ Language Standard` and set `language standard` to `C++17`.
 11. Build the VS project.
-12. The executables are placed at `..\game\hl2.exe` for the client, and `..\game\srcds.exe` for the server.
-    * Note: These paths are outside the repository.
+12. The executables are placed at:
+    Project       | Path
+    -------       | ----
+    `Client (TF)` | `..\game\hl2.exe`
+    `Server (TF)` | `..\game\srcds.exe`
+      * Note: These paths are outside the repository.
 
 ### Running and Debugging
 
@@ -34,7 +39,7 @@
           | `Command`           | `$(SolutionDir)..\game\hl2.exe`                                                               |
           | `Command Arguments` | `-steam -game tf -insecure -novid -nojoy -nosteamcontroller -particle_fallback 2 -allowdebug` |
           | `Working Directory` | `$(SolutionDir)..\game`                                                                       |
-          * Note: Paths here are relative to your copy of the repository (same place where `games.sln` is located).
+            * Note: Paths here are relative to your copy of the repository (same place where `games.sln` is located).
       2. Right click `Client (TF)` and choose `Set as Startup Project`.
   * `Server (TF)` (srcds.exe):
       1. Right click `Server (TF)`, go to `Properties > Configuration Properties > Debugging`, and set the following:
@@ -43,7 +48,7 @@
           | `Command`           | `$(SolutionDir)..\game\srcds.exe`                                                             |
           | `Command Arguments` | `-game tf -console -nomaster -insecure +sv_pure 0 -maxplayers 32 +sv_lan 1 -allowdebug`       |
           | `Working Directory` | Same as `Client (TF)`.                                                                        |
-          * Note: Paths here are relative to your copy of the repository (same place where `games.sln` is located).
+            * Note: Paths here are relative to your copy of the repository (same place where `games.sln` is located).
       2. Right click `Server (TF)` and choose `Set as Startup Project`.
 
 *See [the Valve Developer Wiki](https://developer.valvesoftware.com/wiki/Installing_and_Debugging_the_Source_Code) for another explanation of the last two steps.*
