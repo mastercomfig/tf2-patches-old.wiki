@@ -7,15 +7,15 @@
 * autoconf
 
 #### Libraries:
-* libunwind
-* glibc
-* freetype
-* fontconfig
-* libGL
-* libX11
-* openal
-* libncurses
-* libcurl-gnutls 
+* libunwind (lib32-libunwind on Arch)
+* glibc (lib32-glibc on Arch)
+* freetype2 (lib32-freetype2 on Arch) 
+* fontconfig (lib32-fontconfig on Arch)
+* libGL (should be provided by graphics drivers on all distros (lib32-mesa on Arch if you're using AMD/Intel))
+* libX11 (lib32-libx11 on Arch)
+* openal (lib32-openal on Arch)
+* libncurses (lib32-ncurses on Arch)
+* libcurl-gnutls (lib32-libcurl-gnutls on Arch)
 
 *Note: If you get an error in compiling due to `-lcurl-gnutls` being missing, you need a symlink*:
 
