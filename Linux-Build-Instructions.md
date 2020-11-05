@@ -17,6 +17,9 @@
 * libncurses (lib32-ncurses on Arch)
 * libcurl-gnutls (lib32-libcurl-gnutls on Arch)
 
+##### Easy Install For Arch Based Distros:
+`sudo pacman -S base-devel clang lib32-libunwind lib32-glibc lib32-freetype2 lib32-fontconfig lib32-openal lib32-ncurses lib32-libcurl-gnutls`
+
 *Note: If you get an error in compiling due to `-lcurl-gnutls` being missing, you need a symlink*:
 
 `sudo ln -s /usr/lib32/libcurl-gnutls.so.4 /usr/lib32/libcurl-gnutls.so`
