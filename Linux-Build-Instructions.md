@@ -2,7 +2,7 @@
 #
 ### Dependencies (libraries must be i686/lib32):
 * make
-* Clang/LLVM
+* GCC (or LLVM/clang)
 * automake
 * autoconf
 
