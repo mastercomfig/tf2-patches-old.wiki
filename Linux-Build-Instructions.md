@@ -20,6 +20,9 @@
 ##### Easy Install For Arch Based Distros:
 `sudo pacman -S base-devel clang lib32-libunwind lib32-glibc lib32-freetype2 lib32-fontconfig lib32-openal lib32-ncurses lib32-libcurl-gnutls`
 
+##### Easy Install For *buntu Based Distros:
+`sudo apt install autoconf automake build-essential fontconfig:i386 g++-multilib libcurl4-gnutls-dev:i386 libfontconfig1:i386 libfontconfig1-dev:i386 libfreetype-dev:i386 libncurses-dev:i386 libopenal-dev:i386 libopenal1:i386 libunwind-dev libunwind-dev:i386 libx11-dev:i386 mesa-common-dev:i386`
+
 *Note: If you get an error in compiling due to `-lcurl-gnutls` being missing, you need a symlink*:
 
 `sudo ln -s /usr/lib32/libcurl-gnutls.so.4 /usr/lib32/libcurl-gnutls.so`
