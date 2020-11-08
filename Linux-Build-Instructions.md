@@ -7,18 +7,18 @@
 * autoconf
 
 #### Libraries:
-* libunwind (lib32-libunwind on Arch)
-* glibc (lib32-glibc on Arch)
-* freetype2 (lib32-freetype2 on Arch) 
-* fontconfig (lib32-fontconfig on Arch)
-* libGL (should be provided by graphics drivers on all distros (lib32-mesa on Arch if you're using AMD/Intel))
-* libX11 (lib32-libx11 on Arch)
-* openal (lib32-openal on Arch)
-* libncurses (lib32-ncurses on Arch)
-* libcurl-gnutls (lib32-libcurl-gnutls on Arch)
+* libunwind
+* glibc
+* freetype2
+* fontconfig
+* libGL (should be provided by graphics drivers on all distros)
+* libX11
+* openal
+* libncurses
+* libcurl-gnutls
 
 ##### Easy Install For Arch Based Distros:
-`sudo pacman -S base-devel clang lib32-libunwind lib32-glibc lib32-freetype2 lib32-fontconfig lib32-openal lib32-ncurses lib32-libcurl-gnutls`
+`sudo pacman -S base-devel gcc binutils automake autoconf lib32-libunwind lib32-glibc lib32-freetype2 lib32-fontconfig lib32-mesa lib32-libx11 lib32-libglvnd lib32-openal lib32-ncurses lib32-libcurl-gnutls`
 
 ##### Easy Install For Debian Based Distros:
 `sudo apt install autoconf automake build-essential fontconfig:i386 g++-multilib libcurl4-gnutls-dev:i386 libfontconfig1:i386 libfontconfig1-dev:i386 libfreetype-dev:i386 libncurses-dev:i386 libopenal-dev:i386 libopenal1:i386 libunwind-dev libunwind-dev:i386 libx11-dev:i386 mesa-common-dev:i386`
