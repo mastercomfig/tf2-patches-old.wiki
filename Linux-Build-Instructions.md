@@ -34,10 +34,10 @@
 
 0. Make sure the path leading up to `team-comtress-2` has no spaces in it. This will lead to errors compiling the third party libraries.
 1. Prepare for unforeseen consequences; crashes during compilation aren't common but should be expected.
-2. Run `./build.sh -l` to compile. This can take any amount of time; it took 20 minutes on a Ryzen 5 1600.
+2. Run `./build.sh` to compile. This can take any amount of time; it took 20 minutes on a Ryzen 5 1600. You can pass `-l` to build with clang, `-c number` to change amount of cores used (defaults to max), `-d` or `-dd` to build with varying levels of debug, and `-r` to build with Steam Runtime (not working yet).
 3. To make sure it compiled correctly, run it again. If you see no errors, then it compiled. **Success!**
-4. Run `./link.sh` to symlink your TF2 assets into the `../game` folder. You will get some 'errors' complaining about files already existing; that is normal.
-5. In the main repository directory, run `./run.sh` to launch the game. If you have mangohud installed, this will also launch.
+4. Run `./link.sh` to symlink your TF2 assets into the `../game` folder.
+5. In the main repository directory, run `./run.sh` to launch the game. If you have mangohud installed, this will also inject it.
 
 
 Bug reports are appreciated! Please send a full backtrace by running with LLDB and crashing - `run.sh -d` will launch lldb with the game. Once in LLDB at the terminal, enter `r` at the `(lldb)` prompt to run the game, then reproduce the crash. The game should freeze instead of quitting and in your terminal, LLDB should say what the error was, and be at another prompt. type `bt` to get a backtrace, and put it in an issue on HurricanePootis's fork with how you got there.
