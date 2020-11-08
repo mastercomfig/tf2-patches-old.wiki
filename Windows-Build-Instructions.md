@@ -2,26 +2,46 @@
 #
 ### Building
 
-1. Get [Visual Studio 2019 Community Edition](https://visualstudio.microsoft.com/vs/) for building TF2. The required installation components are:
-    * Desktop development with C++
-    * C++ MFC for latest v142 build tools (x86 & x64)
-2. Clone this repository.
-3. Run `.\download_libs.bat`.
-    * Note: This requires [curl](https://curl.haxx.se/windows/). (included with Windows 10 build 17063 or later)
-4. Open `.\thirdparty\protobuf-2.5.0\vsprojects\libprotobuf.vcxproj`.
-5. Build both the Debug and Release configuration.
-6. Run `reg add "HKLM\SOFTWARE\WOW6432Node\Microsoft\VisualStudio\10.0\Projects\{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}" /v DefaultProjectExtension /t REG_SZ /d vcproj /f`
-7. Set the following [environment variables](https://superuser.com/a/985947):
-    Name                        | Value
-    ----                        | -----
-    `VALVE_NO_AUTO_P4`          | `1`
-    `PreferredToolArchitecture` | `x64`
-8. Run `.\creategameprojects_dev.bat`.
-    * For Debug, use `.\creategameprojects_debug.bat`.
-9. Open `.\games.sln`.
-10. Select all projects. Go to `Properties > C/C++ > Language > C++ Language Standard` and set `language standard` to `C++17`.
-11. Build the VS project.
-12. The executables are placed at:
+0. Requirements:
+    * Have the following set:
+      * [Environment variables](https://superuser.com/a/985947):
+        Name                        | Value
+        ----                        | -----
+        `VALVE_NO_AUTO_P4`          | `1`
+        `PreferredToolArchitecture` | `x64`
+      * Registry keys:
+        Path                        | Name  | Type | Data
+        ----                        | ----  | ---- | ----
+        `HKLM\SOFTWARE\WOW6432Node\Microsoft\VisualStudio\10.0\Projects\{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}` | `DefaultProjectExtension` | String (REG_SZ) | `vcproj`
+    * [curl](https://curl.haxx.se/windows/) (included with Windows 10 build 17063 or later)
+    * [Visual Studio 2019 Community Edition](https://visualstudio.microsoft.com/vs/). The required installation components are:
+      * Desktop development with C++
+      * C++ MFC for latest v142 build tools (x86 & x64)
+1. Open `Developer Command Prompt (or PowerShell) for VS 2019`.
+2. Clone the repository. For example, with git:
+    ```
+    git clone https://github.com/mastercomfig/team-comtress-2.git
+    ```
+3. `cd` into `team-comtress-2`.
+4. Run the following commands:
+    ```
+    .\download_libs.bat
+    msbuild /m /p:Configuration=Debug   thirdparty\protobuf-2.5.0\vsprojects\libprotobuf.vcxproj
+    msbuild /m /p:Configuration=Release thirdparty\protobuf-2.5.0\vsprojects\libprotobuf.vcxproj
+    ```
+    * For Release:
+      ```
+      .\creategameprojects_dev.bat
+      ```
+    * For Debug:
+      ```
+      .\creategameprojects_debug.bat
+      ```
+5. Open `.\games.sln`.
+6. Select all projects. Go to `Properties > C/C++ > Language > C++ Language Standard` and set `language standard` to `C++17`.
+    * Configuration needs to be changed to `Release` if you want to build for Release.
+7. Build the VS project.
+8. The executables are placed at:
     Project       | Path
     -------       | ----
     `Client (TF)` | `..\game\hl2.exe`
