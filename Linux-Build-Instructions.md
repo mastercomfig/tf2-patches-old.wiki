@@ -40,7 +40,7 @@
 ### Instructions:
 
 0. Make sure the path leading up to `team-comtress-2` has no spaces in it. This will lead to errors compiling the third party libraries.
-1. Prepare for unforeseen consequences; crashes during compilation aren't common but should be expected.
+1. Prepare for unforeseen consequences; crashes during compilation aren't common but should be expected. Make sure you're able to scroll back so you can grab error information, as it can keep spewing out info after the exact error.
 2. Run `./build.sh` to compile. This can take any amount of time; it took 20 minutes on a Ryzen 5 1600. You can pass `-l` to build with clang, `-c number` to change amount of cores used (defaults to max), `-d` or `-dd` to build with varying levels of debug, and `-r` to build with Steam Runtime (not working yet).
 3. To make sure it compiled correctly, run it again. If you see no errors, then it compiled. **Success!**
 4. Run `./link.sh` to symlink your TF2 assets into the `../game` folder.
