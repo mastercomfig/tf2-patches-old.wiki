@@ -1,4 +1,4 @@
-**NOTE:** The Linux build is still under development on another fork, and is currently being drafted to merge (see [PR #486](https://github.com/mastercomfig/team-comtress-2/pull/486)) - don't expect stability of any kind.
+**NOTE:** The Linux build is still under development on another fork, and is currently being drafted to merge (see [PR #486](https://github.com/mastercomfig/team-comtress-2/pull/486)) - don't expect stability of any kind. **Make sure to pull HurricanePootis's fork, specifically the `vphysics-rev` branch.**
 #
 ### Dependencies (libraries must be i686/lib32):
 
