@@ -31,7 +31,7 @@ Building has been successful on Ubuntu/Debian and Arch/Arch-based distros - *bui
 
   ```sh
   sudo apt install autoconf automake build-essential fontconfig:i386 g++-multilib libcurl4-gnutls-dev:i386 libfontconfig1:i386 libfontconfig1-dev:i386 libfreetype-dev:i386 libncurses-dev:i386 libopenal-dev:i386 libopenal1:i386 libunwind-dev libunwind-dev:i386 libx11-dev:i386 mesa-common-dev:i386
-```
+  ```
 
 (Make sure to add the i386/lib32 architecture- on the Arch wiki in more detail for Arch, and `sudo dpkg --add-architecture i386 && apt-get update` for Debian/Ubuntu.)
 ### Instructions:
