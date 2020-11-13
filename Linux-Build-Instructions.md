@@ -24,7 +24,7 @@ Building has been successful on Ubuntu/Debian and Arch/Arch-based distros - *bui
 ##### Easy Build Dependency Install For Arch Based Distros:
 
   ```sh
-  sudo pacman -S base-devel gcc binutils automake autoconf lib32-libunwind lib32-glibc lib32-freetype2 lib32-fontconfig lib32-mesa lib32-libx11 lib32-libglvnd lib32-openal lib32-ncurses lib32-libcurl-gnutls
+  sudo pacman -S --needed base-devel gcc binutils automake autoconf lib32-libunwind lib32-glibc lib32-freetype2 lib32-fontconfig lib32-mesa lib32-libx11 lib32-libglvnd lib32-openal lib32-ncurses lib32-libcurl-gnutls
   ```
 
 ##### Easy Build Dependency Install For Debian Based Distros:
