@@ -1,6 +1,8 @@
 **NOTE:** The Linux build is still under development on another fork, and is currently being drafted to merge (see [PR #486](https://github.com/mastercomfig/team-comtress-2/pull/486)) - don't expect stability of any kind. **Make sure to pull HurricanePootis's fork, specifically the `vphysics-rev` branch.**
 
 Building has been successful on Ubuntu/Debian and Arch/Arch-based distros - *buildtime* dependencies are listed below for both. Note a successful compilation doesn't mean it will run (may be due to missing runtime dependencies, or a distro quirk (Linux Mint). Fedora/RPM and Gentoo/Portage based dependencies will be added soon. **Note that building requires some knowledge of the build process in general. If you aren't comfortable building, wait for precompiled binaries like the Windows version to be made.** 
+
+**Currently does not build on Fedora 32+ due to no lib32 packages. (no 32 bit support)**
 #
 ### Dependencies (libraries must be i686/lib32):
 
