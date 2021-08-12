@@ -31,7 +31,7 @@
     msbuild /m /p:Configuration=Debug   thirdparty\protobuf-2.5.0\vsprojects\libprotobuf.vcxproj
     msbuild /m /p:Configuration=Release thirdparty\protobuf-2.5.0\vsprojects\libprotobuf.vcxproj
     ```
-    (alternatively, you can open the project in VS build both the Debug and Release configuration for the project)
+    (alternatively, you can open the project in VS and build both the Debug and Release configuration for the project)
     * For Release:
       ```
       .\creategameprojects_dev.bat
