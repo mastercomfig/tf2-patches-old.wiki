@@ -22,7 +22,7 @@
     ```
     git clone https://github.com/mastercomfig/team-comtress-2.git
     ```
-3. `cd` into `team-comtress-2`.
+3. `cd` into `team-comtress-2/src`.
 4. Run the following commands:
     ```
     .\download_libs.bat
@@ -47,12 +47,13 @@
     -------       | ----
     `Client (TF)` | `..\game\hl2.exe`
     `Server (TF)` | `..\game\srcds.exe`
-      * Note: These paths are outside the repository.
+
 
 ### Running and Debugging
 
-1. For the compiled binaries to run, you will need to copy your current TF2 installation to `..\game` (relative to your repository, outside of it).
-2. To setup debugging in Visual Studio:
+1. Copy the contents of the `game_clean/copy` folder into `game/`.
+2. Copy your current TF2 installation to `..\game` (relative to your repository, outside of it), skip replacing files.
+3. To setup debugging in Visual Studio:
   * `Client (TF)` (hl2.exe):
       1. Right click `Client (TF)`, go to `Properties > Configuration Properties > Debugging`, and set the following:
           |                     |                                                                                               |
