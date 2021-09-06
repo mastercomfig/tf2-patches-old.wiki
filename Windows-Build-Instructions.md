@@ -5,14 +5,14 @@
 0. Requirements:
     * Have the following set:
       * [Environment variables](https://superuser.com/a/985947):
-        Name                        | Value
-        ----                        | -----
-        `VALVE_NO_AUTO_P4`          | `1`
-        `PreferredToolArchitecture` | `x64`
+        | Name                        | Value |
+        | ----                        | ----- |
+        | `VALVE_NO_AUTO_P4`          | `1`   |
+        | `PreferredToolArchitecture` | `x64` |
       * Registry keys:
-        Path                        | Name  | Type | Data
-        ----                        | ----  | ---- | ----
-        `HKLM\SOFTWARE\WOW6432Node\Microsoft\VisualStudio\10.0\Projects\{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}` | `DefaultProjectExtension` | String (REG_SZ) | `vcproj`
+        | Path                        | Name  | Type | Data |
+        | ----                        | ----  | ---- | ---- |
+        | `HKLM\SOFTWARE\WOW6432Node\Microsoft\VisualStudio\10.0\Projects\{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}` | `DefaultProjectExtension` | String (REG_SZ) | `vcproj` |
     * [curl](https://curl.haxx.se/windows/) (included with Windows 10 build 17063 or later)
     * [Visual Studio 2019 Community Edition](https://visualstudio.microsoft.com/vs/). The required installation components are:
       * Desktop development with C++
@@ -46,10 +46,10 @@
     * Configuration needs to be changed to `Release` if you want to build for Release.
 7. Build the VS project.
 8. The executables are placed at:
-    Project       | Path
-    -------       | ----
-    `Client (TF)` | `..\game\hl2.exe`
-    `Server (TF)` | `..\game\srcds.exe`
+    | Project       | Path                |
+    | -------       | ----                |
+    | `Client (TF)` | `..\game\hl2.exe`   |
+    | `Server (TF)` | `..\game\srcds.exe` |
 
 
 ### Running and Debugging
