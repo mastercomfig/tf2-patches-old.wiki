@@ -1,5 +1,3 @@
-**NOTE:** The Linux build is still under development on another fork, and is currently being drafted to merge (see [PR #486](https://github.com/mastercomfig/team-comtress-2/pull/486)) - don't expect stability of any kind. **Make sure to pull HurricanePootis's fork, specifically the `vphysics-rev` branch.**
-
 Building has been successful on Ubuntu/Debian and Arch/Arch-based distros - *buildtime* dependencies are listed below for both. Note a successful compilation doesn't mean it will run (may be due to missing runtime dependencies, or a distro quirk (Linux Mint). Fedora/RPM and Gentoo/Portage based dependencies will be added soon. **Note that building requires some knowledge of the build process in general. If you aren't comfortable building, wait for precompiled binaries like the Windows version to be made.** 
 
 **Currently does not build on Fedora 32+ due to no lib32 packages. (no 32 bit support)**
@@ -28,11 +26,12 @@ Building has been successful on Ubuntu/Debian and Arch/Arch-based distros - *bui
   ```sh
   sudo pacman -S --needed base-devel gcc binutils automake autoconf lib32-libunwind lib32-glibc lib32-freetype2 lib32-fontconfig lib32-mesa lib32-libx11 lib32-libglvnd lib32-openal lib32-ncurses lib32-libcurl-gnutls
   ```
+Additionally, install `lib32-gperftools` from the AUR.
 
 ##### Easy Build Dependency Install For Debian Based Distros:
 
   ```sh
-  sudo apt install autoconf automake build-essential fontconfig:i386 g++-multilib libcurl4-gnutls-dev:i386 libfontconfig1:i386 libfontconfig1-dev:i386 libfreetype-dev:i386 libncurses-dev:i386 libopenal-dev:i386 libopenal1:i386 libunwind-dev libunwind-dev:i386 libx11-dev:i386 mesa-common-dev:i386
+  sudo apt install autoconf automake build-essential fontconfig:i386 g++-multilib libtcmalloc-minimal4:i386 libcurl4-gnutls-dev:i386 libfontconfig1:i386 libfontconfig1-dev:i386 libfreetype-dev:i386 libncurses-dev:i386 libopenal-dev:i386 libopenal1:i386 libunwind-dev libunwind-dev:i386 libx11-dev:i386 mesa-common-dev:i386
   ```
 
 (Make sure to add the i386/lib32 architecture- on the Arch wiki in more detail for Arch, and `sudo dpkg --add-architecture i386 && apt-get update` for Debian/Ubuntu.)
