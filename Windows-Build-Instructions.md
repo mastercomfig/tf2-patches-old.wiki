@@ -42,7 +42,7 @@
       .\creategameprojects_debug.bat
       ```
 5. Open `.\games.sln`.
-6. Build the VS project.
+6. Build the VS solution.
 7. The executables are placed at:
     | Project       | Path                |
     | -------       | ----                |
