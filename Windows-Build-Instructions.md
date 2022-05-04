@@ -42,11 +42,8 @@
       .\creategameprojects_debug.bat
       ```
 5. Open `.\games.sln`.
-6. Select all projects. Go to `Properties > C/C++ > Language > C++ Language Standard` and set `language standard` to `C++17`.
-    * Make sure they are set for **`All Configurations`**.
-    * Configuration needs to be changed to `Release` if you want to build for Release.
-7. Build the VS project.
-8. The executables are placed at:
+6. Build the VS project.
+7. The executables are placed at:
     | Project       | Path                |
     | -------       | ----                |
     | `Client (TF)` | `..\game\hl2.exe`   |
