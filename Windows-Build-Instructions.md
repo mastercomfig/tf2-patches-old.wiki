@@ -24,8 +24,8 @@
     .\download_libs.bat
     ```
     ```
-    msbuild /m /p:Configuration=Debug   thirdparty\protobuf-2.6.1\vsprojects\libprotobuf.vcxproj
-    msbuild /m /p:Configuration=Release thirdparty\protobuf-2.6.1\vsprojects\libprotobuf.vcxproj
+    msbuild /m /p:Configuration=Debug src\thirdparty\protobuf-2.6.1\vsprojects\libprotobuf.vcxproj
+    msbuild /m /p:Configuration=Release src\thirdparty\protobuf-2.6.1\vsprojects\libprotobuf.vcxproj
     ```
     (alternatively, you can open the project in VS and build both the Debug and Release configuration for the project)
     ```
