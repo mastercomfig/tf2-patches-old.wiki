@@ -28,14 +28,9 @@
     msbuild /m /p:Configuration=Release thirdparty\protobuf-2.6.1\vsprojects\libprotobuf.vcxproj
     ```
     (alternatively, you can open the project in VS and build both the Debug and Release configuration for the project)
-    * For Release:
-      ```
-      .\creategameprojects_dev.bat
-      ```
-    * For Debug:
-      ```
-      .\creategameprojects_debug.bat
-      ```
+    ```
+    .\creategameprojects.bat
+    ```
 5. Open `.\games.sln`.
 6. Build the VS solution.
 7. The executables are placed at:
