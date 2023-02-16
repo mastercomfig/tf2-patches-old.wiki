@@ -4,6 +4,10 @@
 
 0. Requirements:
     * Have the following set:
+      * [Environment variables](https://superuser.com/a/985947):
+        | Name                        | Value |
+        | ----                        | ----- |
+        | `PreferredToolArchitecture` | `x64` |
       * Registry keys:
         | Path                        | Name  | Type | Data |
         | ----                        | ----  | ---- | ---- |
