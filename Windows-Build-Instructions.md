@@ -9,7 +9,7 @@
         | ----                        | ----  | ---- | ---- |
         | `HKLM\SOFTWARE\WOW6432Node\Microsoft\VisualStudio\10.0\Projects\{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}` | `DefaultProjectExtension` | string (REG_SZ) | `vcproj` |
     * [curl](https://curl.haxx.se/windows/) (included with Windows 10 build 17063 or later)
-    * [Visual Studio 2022 Community Edition](https://visualstudio.microsoft.com/vs/). The required installation components are:
+    * [Visual Studio 2022](https://visualstudio.microsoft.com/vs/). The required installation components are:
       * Desktop development with C++
       * C++ MFC for latest v143 build tools (x86 & x64)
 1. Open `Developer Command Prompt (or PowerShell) for VS 2022`.
