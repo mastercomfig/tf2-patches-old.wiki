@@ -49,7 +49,7 @@
           |                     |                                                                                               |
           | ------------------- | --------------------------------------------------------------------------------------------- |
           | `Command`           | `$(SolutionDir)..\game\hl2.exe`                                                               |
-          | `Command Arguments` | `-steam -game tf -insecure  -allowdebug -NOINITMEMORY` |
+          | `Command Arguments` | `-steam -game tf -insecure  -allowdebug` |
           | `Working Directory` | `$(SolutionDir)..\game`                                                                       |
             * Note: Paths here are relative to your copy of the repository (same place where `games.sln` is located).
       2. Right click `Client (TF)` and choose `Set as Startup Project`.
@@ -58,7 +58,7 @@
           |                     |                                                                                               |
           | ------------------- | --------------------------------------------------------------------------------------------- |
           | `Command`           | `$(SolutionDir)..\game\srcds.exe`                                                             |
-          | `Command Arguments` | `-game tf -console -nomaster -insecure -maxplayers 32 +sv_lan 1 -allowdebug -NOINITMEMORY`    |
+          | `Command Arguments` | `-game tf -console -nomaster -insecure -maxplayers 32 +sv_lan 1 -allowdebug`    |
           | `Working Directory` | Same as `Client (TF)`.                                                                        |
             * Note: Paths here are relative to your copy of the repository (same place where `games.sln` is located).
       2. Right click `Server (TF)` and choose `Set as Startup Project`.
