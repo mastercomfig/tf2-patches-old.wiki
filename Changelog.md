@@ -1,5 +1,5 @@
 * Performance optimizations:
-  * SSE2 is now enabled throughout the engine. This enables optimizations throughout the engine, but requires a CPU from at least 2003.
+  * SSE2 is now enabled throughout the engine. This enables optimizations throughout the engine, but requires a CPU from at least 2003!
   * Character and object animation has been greatly optimized, increasing FPS during large team fights
   * Improved the performance of particle sprite rendering
   * Fixed an issue that caused some particles to do more collision calculations than required
