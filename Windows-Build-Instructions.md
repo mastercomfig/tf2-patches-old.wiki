@@ -1,4 +1,4 @@
-**DISCLAIMER**: If you are not a developer, building the game from source is not what you want. Use the pre-built [Releases](https://github.com/mastercomfig/team-comtress-2/releases). Also, building this on [Mac](Mac-Build-Instructions)/[Linux](Linux-Build-Instructions), while possible, is not covered here. Please let us know if you get it to work!
+**DISCLAIMER**: If you are not a developer, building the game from source is not what you want. Use the pre-built [Releases](https://github.com/mastercomfig/team-comtress-2/releases). Also, building this on [Linux](Linux-Build-Instructions), while possible, is not covered here. Please let us know if you get it to work!
 #
 ### Building
 
