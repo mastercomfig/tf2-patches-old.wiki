@@ -11,14 +11,35 @@
   * Reduced the possibility of stutters when encountering new models during gameplay
   * Optimized various aspects of player and weapon rendering
   * Fixed an issue where collision was queried inefficiently during local player movement
+  * Fixed the FPS being reduced when moving the mouse on Windows, especially with high poll rate mice
+  * Optimized the inspect target HUD
+  * Some low quality DX8 level effects are now applied for low end DX9 machines
+  * Slightly optimized occlusion
+  * Now launches with above normal priority by default on Windows to fix issues when running different intensive processes at the same time
+  * Fixed a L4D only feature causing server overhead
+  * Fixed ragdolls not fading out properly according to settings
+  * Re-enabled cheap water LOD
 * Load time optimizations:
   * Game startup has been improved
+  * Map load time has been improved
 * HUD fixes:
   * Fixed the loading screen tip suddenly changing during map loads
   * Fixed various HUD exploits related to showing/hiding elements (should also improve performance)
   * Optimized how the HUD handles data updates
   * Optimized the rendering of text and fonts
   * Optimized the rendering of HUD elements in general and their animations
+* Bug fixes:
+  * Fixed various platform-specific inaccuracies in numeric values, for example the small ammo pack giving 40 metal on Linux and 41 metal on Windows
+  * Fixed Steam ID being invalid while connecting in some situations
+  * Fixed some cvars only being able to be set in dxsupport.cfg
+  * Fixed `r_decals 0` not blocking dynamic decal spawns
+  * Fixed some non-existant cvars still available in some systems
+  * Fixed crashes on some maps with large lightmaps when using `r_hunkalloclightmap 1` (default)
+  * Fixed a few networking setting exploits
+  * Fixed cvarlist not printing out decimal values
+  * Fixed duplicate sounds overlapping too much and cancelling other sounds
+  * Fixed a crash on some community maps with large lightmaps
+  * Various stability fixes
 * Gameplay fixes:
   * Deploy time bonuses are now considered when applying the switch from bonus, commonly encountered with the Degreaser
   * Fixed the MvM bomb carrier announcer voice line playing when compression blasting a TFBot with the intel off of its path
@@ -80,4 +101,23 @@
   * Reduced maximum lag compensation from 1 second to 0.5 seconds
   * Reduced maximum cl_interp value from 0.5 seconds to 0.2 seconds
   * Fixed an alignment issue with interpolation and networking rate
-  * 
+  * Fixed various networking exploits
+* **Demo fixes:**
+  * `ds_enable 4` added to only record strictly competitive (matchmaking and community) matches
+  * Fixed `ds_min_streak 1` not logging every kill in Demo Support
+  * Added `demo_readinitialcommands 0` to skip applying user-specific point of view settings in demos
+* **MvM fixes:**
+  * Added new MvM response rules and sounds
+  * Fixed the explosive headshot not dealing bullet damage
+  * Fixed revives between waves counting towards a penalty
+  * Fixed the upgrade panel closing during irrelevant game coordinator updates
+  * Fixed credits being lost in the bot spawn area
+  * Fixed the Tank not crediting critical hit bonus from damage
+  * Fixed the Tank not taking double damage from a player with Strength power up
+  * Fixed not being able to tickle common MvM bots
+* **New features:**
+  * Added a cvar `tf_taunt_first_person_always` to force taunts to be from a first-person perspective
+  * Added `tf_viewmodels_offset_override` within a restricted range of -2 to 2.5 for X and -2 to 2 for Y and Z
+  * Added `tf_dingaling_lasthit_repeat_delay` to restrict frequency of last hit sounds
+  * Added a cvar `tf_pipebomb_disable_random_launch` for disabling randomness in Demoman's projectile fire
+  * Added a cvar `tf_skip_equip_action_hint` for disabling equip action item hints (like the Power Up Canteen)
