@@ -19,7 +19,7 @@
 1. Open `Developer Command Prompt (or PowerShell) for VS 2022`.
 2. Clone the repository. For example, with git:
     ```
-    git clone https://github.com/mastercomfig/team-comtress-2.git --recurse-submodules
+    git clone https://github.com/mastercomfig/tf2-patches.git --recurse-submodules
     ```
     * If you already cloned the project and forgot `--recurse-submodules`, you can clone them by running `git submodule update --init`.
 3. `cd` into `team-comtress-2/src`.
@@ -28,7 +28,7 @@
     .\download_libs.bat
     ```
     ```
-    .\creategameprojects.bat
+    .\createprojects.bat
     ```
 5. Open `.\everything.sln`.
 6. Build the VS solution.
